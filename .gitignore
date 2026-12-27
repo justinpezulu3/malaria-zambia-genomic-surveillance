@@ -1,0 +1,8 @@
+
+# Large data files: download them with the scripts instead
+data/raw/*
+!data/raw/.gitkeep
+*.vcf.gz
+*.cram
+*.zarr.zip
+*.npy
